@@ -1,0 +1,3 @@
+An orchard contains apple trees and other fruit trees. Gardening requires sunlight,
+water and healthy soil. Apples and bananas are common fruit. Farmers harvest crops
+and manage irrigation. This document is unrelated to computer programming.

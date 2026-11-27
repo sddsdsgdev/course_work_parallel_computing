@@ -1,0 +1,4 @@
+A database stores structured information. Database transactions provide consistency
+and isolation. An inverted index maps each term to a posting list of documents.
+Keyword search retrieves matching documents and BM25 ranks their relevance.
+Hash tables support efficient lookups and insertions.

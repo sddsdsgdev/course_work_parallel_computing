@@ -1,0 +1,4 @@
+Computer networks connect clients to servers. HTTP is a request response protocol.
+A REST API exchanges JSON messages. WebSocket provides a persistent bidirectional
+connection for streaming events. Multiple clients can send search requests concurrently.
+Docker Compose starts cooperating services from a single configuration.

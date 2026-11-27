@@ -1,0 +1,4 @@
+Machine learning trains models on data to make predictions. Neural networks learn
+patterns with gradient descent. Artificial intelligence includes natural language
+processing and large language models. Search query expansion adds related keywords
+and synonyms to improve recall in an information retrieval system.

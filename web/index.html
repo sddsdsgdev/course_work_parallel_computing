@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parallel Search — пошук у документах</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/" aria-label="Parallel Search, головна"><span class="brand-icon">⌕</span> parallel<span>search</span></a><span id="health" class="status">Перевіряємо сервер…</span></header>
+  <main>
+    <section class="intro"><span class="eyebrow">ПАРАЛЕЛЬНІ ОБЧИСЛЕННЯ / КУРСОВА РОБОТА</span><h1>Знайди потрібне.<br><span>Серед тисяч документів.</span></h1><p>Пошук за ключовими словами з розширенням запиту локальною мовною моделлю.</p></section>
+    <section class="search-card" aria-label="Пошук документів">
+      <form id="search-form"><label for="query">Що шукаємо?</label><div class="search-row"><input id="query" name="query" maxlength="2048" placeholder="Наприклад: parallel computing" required autocomplete="off"><button id="search-button" type="submit">Знайти <span aria-hidden="true">↗</span></button></div><div class="options"><label class="toggle"><input type="checkbox" id="use-llm" checked> Розширити запит через Ollama</label><span>Документи й запити — англійською</span></div></form>
+      <div class="suggestions"><span>Спробуй:</span><button type="button" data-query="parallel computing">parallel computing</button><button type="button" data-query="machine learning">machine learning</button><button type="button" data-query="database">database</button></div>
+    </section>
+    <section class="workspace">
+      <div class="results-panel"><div class="section-heading"><h2>Результати</h2><span id="result-meta">Готові до пошуку</span></div><div id="message" role="status" aria-live="polite"></div><div id="results"><div class="empty"><span class="empty-symbol" aria-hidden="true">⌕</span><h3>Почни з простого запиту</h3><p>Знайдені документи, їхні оцінки релевантності<br>та фрагменти тексту з’являться тут.</p></div></div></div>
+      <aside><section class="side-card"><span class="eyebrow">ЯК ПРАЦЮЄ ПОШУК</span><h2>Етапи обробки</h2><ol class="pipeline"><li id="stage-expansion"><span class="step-number">1</span><div><strong>Розширення запиту</strong><p>Ключові слова та синоніми від Ollama</p><div id="expanded-terms" class="terms"></div></div></li><li id="stage-search"><span class="step-number">2</span><div><strong>Пошук в індексі</strong><p>Зіставлення слів і ранжування BM25</p></div></li><li id="stage-done"><span class="step-number">3</span><div><strong>Результати готові</strong><p>Документи за релевантністю</p></div></li></ol></section>
+        <section class="side-card index-card"><div class="section-heading"><h2>Індекс документів</h2><button id="refresh" class="text-button" title="Оновити статистику" aria-label="Оновити статистику">↻</button></div><div class="metrics"><div><strong id="documents">—</strong><span>документів</span></div><div><strong id="build-time">—</strong><span>побудова</span></div></div><form id="index-form"><label for="threads">Кількість потоків</label><div class="index-row"><input id="threads" type="number" min="1" max="64" value="4" required><button id="index-button" type="submit" class="secondary">Перебудувати</button></div></form><p class="small" id="index-detail">Дані завантажуються…</p></section></aside>
+    </section>
+  </main>
+  <footer><span>Parallel Search · C++17</span><span>Власний індекс · Пул потоків · Ollama</span></footer>
+</body>
+</html>

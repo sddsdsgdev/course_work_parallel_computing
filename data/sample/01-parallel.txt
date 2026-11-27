@@ -1,0 +1,4 @@
+Parallel computing divides a large task into smaller tasks processed simultaneously.
+A thread pool manages worker threads and a queue of jobs. Parallel index construction
+improves document processing throughput when computation can use multiple CPU cores.
+The speedup depends on synchronization, memory bandwidth and disk input output.

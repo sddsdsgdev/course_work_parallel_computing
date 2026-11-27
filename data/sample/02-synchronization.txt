@@ -1,0 +1,4 @@
+Concurrent programming needs synchronization. A mutex protects a critical section.
+A race condition occurs when threads access shared data without correct coordination.
+Shared mutexes allow multiple readers or one writer. A sharded hash table reduces
+lock contention by partitioning keys into independent groups.
