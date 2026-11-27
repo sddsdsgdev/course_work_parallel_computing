@@ -1,0 +1,19 @@
+name: C++ checks
+on: [push, pull_request]
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch pinned headers
+        run: python3 scripts/fetch_dependencies.py
+      - name: Configure and compile
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release && cmake --build build -j 2
+      - name: Core tests
+        run: ctest --test-dir build --output-on-failure
+      - name: REST, WebSocket and CLI integration
+        run: python3 tests/integration.py
+      - name: Validate Compose configuration
+        run: docker compose config --quiet
+      - name: Build Docker image (includes C++ tests)
+        run: docker build -t parallel-search:ci .

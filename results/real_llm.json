@@ -1,0 +1,116 @@
+{
+  "status": "passed",
+  "ollama": {
+    "version": "0.40.18"
+  },
+  "models": {
+    "models": [
+      {
+        "name": "qwen2.5:0.5b",
+        "model": "qwen2.5:0.5b",
+        "modified_at": "2026-11-28T02:57:44.1760909+07:00",
+        "size": 397821319,
+        "digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen2",
+          "families": [
+            "qwen2"
+          ],
+          "parameter_size": "494.03M",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 896,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools"
+        ]
+      }
+    ]
+  },
+  "query": "AI",
+  "total_time_ms": 1310.6307999696583,
+  "messages": [
+    {
+      "data": {
+        "expanded_terms": [
+          "ai",
+          "artificial",
+          "deep",
+          "intelligence",
+          "language",
+          "learning",
+          "machine"
+        ],
+        "original": "AI",
+        "time_ms": 1309.0255,
+        "used_llm": true
+      },
+      "stage": "query_expansion"
+    },
+    {
+      "data": {
+        "results": [
+          {
+            "doc_id": "doc-00001-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 00001. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          },
+          {
+            "doc_id": "doc-00105-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 00105. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          },
+          {
+            "doc_id": "doc-00201-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 00201. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          },
+          {
+            "doc_id": "doc-00393-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 00393. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          },
+          {
+            "doc_id": "doc-00489-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 00489. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          },
+          {
+            "doc_id": "doc-00585-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 00585. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          },
+          {
+            "doc_id": "doc-00777-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 00777. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          },
+          {
+            "doc_id": "doc-00881-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 00881. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          },
+          {
+            "doc_id": "doc-01169-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 01169. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          },
+          {
+            "doc_id": "doc-01265-learning.txt",
+            "score": 15.792614179865852,
+            "snippet": "Document 01265. Research notes about learning. Machine learning uses training data to fit predictive models. Neural networks learn representations with gradient descent. Artificial intelligence includes classification, regression and natura..."
+          }
+        ],
+        "time_ms": 0.5938
+      },
+      "stage": "keyword_search"
+    },
+    {
+      "stage": "done"
+    }
+  ]
+}

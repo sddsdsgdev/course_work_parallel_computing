@@ -1,0 +1,20 @@
+@startuml
+actor "Web UI" as Client
+participant Server
+participant Ollama
+participant SearchEngine
+Client -> Server: WS /ws/search {query}
+Server -> Ollama: POST /api/generate {stream:false,format:json}
+alt valid model response
+  Ollama --> Server: response: JSON terms
+  Server -> Server: retain original + at most 8 new terms
+else service unavailable or malformed response
+  Ollama --> Server: error / timeout
+  Server -> Server: used_llm=false; warning; original terms
+end
+Server --> Client: stage=query_expansion
+Server -> SearchEngine: search(expanded terms)
+SearchEngine --> Server: results
+Server --> Client: stage=keyword_search
+Server --> Client: stage=done
+@enduml

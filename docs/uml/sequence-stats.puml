@@ -1,0 +1,14 @@
+@startuml
+actor "Web UI" as Client
+participant Server
+participant SearchEngine
+participant Ollama
+Client -> Server: GET /api/stats
+Server -> SearchEngine: snapshot()
+SearchEngine --> Server: published state (or null)
+Server --> Client: documents, index_build_time_ms, threads_used
+Client -> Server: GET /api/health
+Server -> Ollama: GET /api/tags (timeout: 2s)
+Ollama --> Server: available / error
+Server --> Client: 200 {status:ok, ollama:bool}
+@enduml

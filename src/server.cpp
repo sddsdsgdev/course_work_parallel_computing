@@ -58,6 +58,7 @@ int main() {
         ps::Ollama ollama(env("OLLAMA_URL", "http://127.0.0.1:11434"), model);
         crow::SimpleApp app;
         app.loglevel(crow::LogLevel::Warning);
+        app.tcp_nodelay(true).websocket_tcp_nodelay(true);
 
         CROW_ROUTE(app, "/api/health")([&] {
             return response(200, {{"status", "ok"}, {"ollama", ollama.healthy()}});

@@ -2,6 +2,7 @@
 The mock verifies protocol behavior; it is not a neural model or a production fallback.
 """
 import argparse
+import csv
 from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -108,6 +109,17 @@ def main():
         check('binary WebSocket input rejected', exchange(base, b'hello', binary=True)[0]['stage'] == 'error')
         cli = subprocess.run([str(args.cli.resolve()), '--url', base, '--json', 'database'], capture_output=True, text=True, timeout=30)
         check('native CLI retrieves JSON results', cli.returncode == 0 and json.loads(cli.stdout)['results'][0]['doc_id'] == '04-database.txt')
+        cases = []
+        for query, expected in [('parallel', '01-parallel.txt'), ('database', '04-database.txt'),
+                                ('apple', '06-gardening.txt'), ('neural', '03-machine-learning.txt'),
+                                ('websocket', '05-network.txt'), ('zzzzunknown', '(empty)')]:
+            value = request('/api/search', {'query': query, 'mode': 'keyword'})[1]
+            actual = value['results'][0]['doc_id'] if value['results'] else '(empty)'
+            check('search case: ' + query, actual == expected)
+            cases.append({'query': query, 'expected': expected, 'actual': actual, 'status': 'PASS'})
+        with (output / 'search_cases.csv').open('w', newline='', encoding='utf-8') as file:
+            writer = csv.DictWriter(file, fieldnames=['query', 'expected', 'actual', 'status'])
+            writer.writeheader(); writer.writerows(cases)
         for path, expected in [('/', 'Parallel Search'), ('/app.js', 'WebSocket'), ('/style.css', '--green')]:
             with urllib.request.urlopen(base + path) as result:
                 check('web asset ' + path, expected in result.read().decode())

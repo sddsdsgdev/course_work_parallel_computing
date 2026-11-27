@@ -1,0 +1,25 @@
+@startuml
+actor Client
+participant Server
+participant SearchEngine
+participant ThreadPool
+participant InvertedIndex
+Client -> Server: POST /api/index {threads}
+Server -> SearchEngine: build(data, threads)
+SearchEngine -> SearchEngine: try_lock(build_mutex)
+SearchEngine -> SearchEngine: enumerate/sort paths; allocate metadata
+SearchEngine -> ThreadPool: create(threads)
+loop each document (bounded queue)
+  SearchEngine -> ThreadPool: submit(document task)
+end
+group Workers execute concurrently
+  ThreadPool -> ThreadPool: tokenize; local TermCounter
+  ThreadPool -> InvertedIndex: add(term, doc_id, frequency)
+  InvertedIndex -> InvertedIndex: lock one shard; update; unlock
+end
+ThreadPool --> SearchEngine: all futures complete
+SearchEngine -> SearchEngine: atomic_store(new snapshot)
+SearchEngine --> Server: documents_indexed, time_ms
+Server --> Client: HTTP 200 JSON
+note over SearchEngine: Failed builds preserve the previous snapshot.
+@enduml

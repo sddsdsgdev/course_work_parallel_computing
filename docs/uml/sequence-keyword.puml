@@ -1,0 +1,17 @@
+@startuml
+actor "Web / CLI" as Client
+participant Server
+participant SearchEngine
+participant Snapshot
+Client -> Server: POST /api/search {query, mode:keyword}
+Server -> SearchEngine: search(query)
+SearchEngine -> Snapshot: atomic_load(current)
+SearchEngine -> SearchEngine: normalize and deduplicate terms
+loop query terms
+  SearchEngine -> Snapshot: lookup(term) under shared shard lock
+  Snapshot --> SearchEngine: postings
+end
+SearchEngine -> SearchEngine: BM25 scores; top 10; snippets
+SearchEngine --> Server: results
+Server --> Client: JSON {results, time_ms}
+@enduml

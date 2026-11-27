@@ -1,0 +1,30 @@
+@startuml
+node "Host" {
+  artifact "Web browser" as Web
+  artifact "C++ CLI search" as CLI
+  folder "Corpus *.txt" as Corpus
+  node "Docker Compose" {
+    node "server container" as Server {
+      component "Crow REST / WebSocket" as API
+      component "SearchEngine" as Engine
+      component "Own ThreadPool" as Pool
+      database "In-memory sharded index" as Index
+    }
+    node "ollama container" as Ollama {
+      component "qwen2.5:0.5b" as Model
+    }
+    node "model-init (one-shot)" as Init
+    storage "ollama-models volume" as Models
+  }
+}
+Web --> API: HTTP + WS / localhost:8080
+CLI --> API: HTTP
+API --> Engine
+Engine --> Pool
+Pool --> Index
+Corpus --> Engine: read-only bind mount
+API --> Ollama: HTTP /api/generate
+Init --> Ollama: wait healthy; pull model
+Ollama --> Models: persist model
+Init ..> Server: start after successful init
+@enduml

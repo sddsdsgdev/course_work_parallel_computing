@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="500" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="10" y="237" width="145" height="70" rx="5" ry="0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="45.53955078125" y="290" style="font-family: Arial; font-size: 10px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,580) scale(1,-1)">«client» Browser</text>
+			<path d="M 10,282 L 155,282 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="20" y="266" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,532) scale(1,-1)">HTML / CSS / JavaScript</text>
+			<text x="20" y="252" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,504) scale(1,-1)">REST + WebSocket</text>
+			<rect x="10" y="128" width="145" height="65" rx="5" ry="0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="56.09619140625" y="176" style="font-family: Arial; font-size: 10px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,352) scale(1,-1)">«client» CLI</text>
+			<path d="M 10,168 L 155,168 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="20" y="152" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,304) scale(1,-1)">C++ executable search</text>
+			<text x="20" y="138" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,276) scale(1,-1)">REST keyword search</text>
+			<rect x="230" y="205" width="255" height="110" rx="5" ry="0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="316.0888671875" y="298" style="font-family: Arial; font-size: 10px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,596) scale(1,-1)">«container» server</text>
+			<path d="M 230,290 L 485,290 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="240" y="274" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,548) scale(1,-1)">Crow HTTP workers + WebSocket</text>
+			<text x="240" y="260" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,520) scale(1,-1)">SearchEngine + own ThreadPool</text>
+			<text x="240" y="246" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,492) scale(1,-1)">Own sharded inverted index</text>
+			<text x="240" y="232" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,464) scale(1,-1)">8080 (localhost port mapping)</text>
+			<rect x="230" y="30" width="150" height="75" rx="5" ry="0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="262.75146484375" y="88" style="font-family: Arial; font-size: 10px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,176) scale(1,-1)">«container» ollama</text>
+			<path d="M 230,80 L 380,80 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="240" y="64" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,128) scale(1,-1)">qwen2.5:0.5b</text>
+			<text x="240" y="50" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,100) scale(1,-1)">/api/generate :11434</text>
+			<text x="240" y="36" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,72) scale(1,-1)">named volume: models</text>
+			<rect x="5" y="12" width="160" height="65" rx="5" ry="0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="36.083984375" y="60" style="font-family: Arial; font-size: 10px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,120) scale(1,-1)">«host volume» corpus</text>
+			<path d="M 5,52 L 165,52 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="15" y="36" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,72) scale(1,-1)">*.txt, read-only mount</text>
+			<text x="15" y="22" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,44) scale(1,-1)">sample / generated (2 GiB)</text>
+			<path d="M 155,266 L 230,266 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="230 266, 223.6969 269.0448, 223.6969 262.9552" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="172.279296875" y="273.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,546) scale(1,-1)">HTTP / WS</text>
+			<path d="M 155,160 L 230,225 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="230 225, 223.2427 223.1728, 227.2309 218.571" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="182.056640625" y="199.5" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,399) scale(1,-1)">HTTP</text>
+			<path d="M 350,205 L 325,105 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="325 105, 329.4826 110.3765, 323.5749 111.8534" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="302.59375" y="162.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,324) scale(1,-1)">HTTP /api/generate</text>
+			<path d="M 165,45 L 240,205 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="240 205, 234.5678 200.5851, 240.0816 198.0005" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="188.048828125" y="132.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,264) scale(1,-1)">read .txt</text>
+			<rect x="387" y="30" width="108" height="75" rx="5" ry="0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="405.98291015625" y="88" style="font-family: Arial; font-size: 10px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,176) scale(1,-1)">«init» model-init</text>
+			<path d="M 387,80 L 495,80 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="397" y="64" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,128) scale(1,-1)">ollama pull</text>
+			<text x="397" y="50" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,100) scale(1,-1)">one-shot startup</text>
+			<path d="M 440,105 L 440,205 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="440 205, 436.9552 198.6969, 443.0448 198.6969" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="421.544921875" y="162.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,324) scale(1,-1)">completed</text>
+		</g>
+	</g>
+</svg>

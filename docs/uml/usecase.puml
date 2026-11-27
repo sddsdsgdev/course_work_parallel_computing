@@ -1,0 +1,16 @@
+@startuml
+left to right direction
+actor "Користувач" as User
+rectangle "Parallel Search" {
+  usecase "Побудувати індекс" as Build
+  usecase "Keyword-пошук" as Keyword
+  usecase "LLM-пошук" as Expanded
+  usecase "Переглянути стан" as Stats
+}
+actor "Ollama" as Model
+User --> Build
+User --> Keyword
+User --> Expanded
+User --> Stats
+Model --> Expanded
+@enduml

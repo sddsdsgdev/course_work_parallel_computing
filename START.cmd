@@ -5,7 +5,5 @@ if not exist build\search_server.exe (
   pause
   exit /b 1
 )
-echo Open http://127.0.0.1:8080 in your browser.
-echo Keep this window open. Press Ctrl+C to stop the server.
-build\search_server.exe
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\start_local.ps1
 pause

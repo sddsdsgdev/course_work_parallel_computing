@@ -1,0 +1,7 @@
+query,expected,actual,status
+parallel,01-parallel.txt,01-parallel.txt,PASS
+database,04-database.txt,04-database.txt,PASS
+apple,06-gardening.txt,06-gardening.txt,PASS
+neural,03-machine-learning.txt,03-machine-learning.txt,PASS
+websocket,05-network.txt,05-network.txt,PASS
+zzzzunknown,(empty),(empty),PASS

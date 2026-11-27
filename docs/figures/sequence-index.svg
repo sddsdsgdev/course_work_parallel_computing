@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="500" height="439" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 439" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="439"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-439)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5.0" y="404" width="86.0" height="26" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="30.216796875" y="413" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,826) scale(1,-1)">Web / CLI</text>
+			<path d="M 48,15 L 48,404 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<rect x="106.0" y="404" width="86.0" height="26" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="137.21875" y="413" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,826) scale(1,-1)">Server</text>
+			<path d="M 149,15 L 149,404 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<rect x="207.0" y="404" width="86.0" height="26" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="224.87109375" y="413" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,826) scale(1,-1)">SearchEngine</text>
+			<path d="M 250,15 L 250,404 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<rect x="308.0" y="404" width="86.0" height="26" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="330.3203125" y="413" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,826) scale(1,-1)">ThreadPool</text>
+			<path d="M 351,15 L 351,404 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<rect x="409.0" y="404" width="86.0" height="26" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="442.21484375" y="413" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,826) scale(1,-1)">Index</text>
+			<path d="M 452,15 L 452,404 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<path d="M 48,374 L 149,374 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="149 374, 142.6969 377.0448, 142.6969 370.9552" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="52.25" y="381.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,762) scale(1,-1)">POST /api/index {threads}</text>
+			<path d="M 149,331 L 250,331 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="250 331, 243.6969 334.0448, 243.6969 327.9552" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="165.03515625" y="338.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,676) scale(1,-1)">build(data, threads)</text>
+			<path d="M 250,288 L 351,288 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="351 288, 344.6969 291.0448, 344.6969 284.9552" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="258.041015625" y="295.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,590) scale(1,-1)">submit(document tasks)</text>
+			<path d="M 351,245 L 452,245 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="452 245, 445.6969 248.0448, 445.6969 241.9552" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="352.810546875" y="252.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,504) scale(1,-1)">add(term, posting) [parallel]</text>
+			<path d="M 452,202 L 351,202 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="351 202, 357.3031 198.9552, 357.3031 205.0448" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="347.69140625" y="209.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,418) scale(1,-1)">shard lock -&gt; update -&gt; unlock</text>
+			<path d="M 351,159 L 250,159 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="250 159, 256.3031 155.9552, 256.3031 162.0448" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="270.9296875" y="166.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,332) scale(1,-1)">futures complete</text>
+			<path d="M 250,116 L 149,116 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="149 116, 155.3031 112.9552, 155.3031 119.0448" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="154.037109375" y="123.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,246) scale(1,-1)">atomic publish + statistics</text>
+			<path d="M 149,73 L 48,73 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="48 73, 54.30313 69.95524, 54.30313 76.04476" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="36.46484375" y="80.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,160) scale(1,-1)">200: documents_indexed, time_ms</text>
+		</g>
+	</g>
+</svg>

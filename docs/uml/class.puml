@@ -1,0 +1,55 @@
+@startuml
+class SearchEngine {
+  - current_: shared_ptr<const Snapshot>
+  - build_mutex_: mutex
+  + build(directory, threads)
+  + search(query, limit)
+  + snapshot()
+}
+class Snapshot {
+  + documents: vector<Document>
+  + index: InvertedIndex
+  + build_time_ms: double
+  + threads: size_t
+  + bytes: uintmax_t
+}
+class InvertedIndex {
+  - shards_: array<Shard,64>
+  + add(term, posting)
+  + lookup(term, visitor)
+}
+class Shard {
+  + mutex: shared_mutex
+  + buckets: array<vector<Entry>,256>
+}
+class Entry {
+  + term: string
+  + postings: vector<Posting>
+}
+class Posting {
+  + document: uint32_t
+  + frequency: uint32_t
+}
+class ThreadPool {
+  - workers_: vector<thread>
+  - queue_: vector<function<void()>>
+  - head_, count_, active_: size_t
+  - mutex_: mutex
+  - ready_, space_, idle_: condition_variable
+  + submit(task): future
+  + wait_idle()
+}
+class TermCounter {
+  - buckets_: array<vector<Term>,1024>
+  + add(word)
+  + each(visitor)
+}
+SearchEngine o--> Snapshot : atomic shared ownership
+Snapshot *-- InvertedIndex
+InvertedIndex *-- "64" Shard
+Shard *-- "*" Entry
+Entry *-- "*" Posting
+SearchEngine ..> ThreadPool : build creates pool
+ThreadPool ..> TermCounter : task-local
+TermCounter ..> InvertedIndex : insert term frequencies
+@enduml

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="500" height="310" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 310" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="310"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-310)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="100" y="12" width="380" height="286" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<text x="249.3125" y="280" style="font-family: Arial; font-size: 12px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,560) scale(1,-1)">Parallel Search</text>
+			<circle cx="40" cy="195" r="10" style="stroke: rgb(14%,23%,21%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<path d="M 40,185 L 40,150 Z" style="stroke: rgb(14%,23%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 19,174 L 61,174 Z" style="stroke: rgb(14%,23%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 40,150 L 23,128 Z" style="stroke: rgb(14%,23%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 40,150 L 57,128 Z" style="stroke: rgb(14%,23%,21%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="16.060791015624996" y="110" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,220) scale(1,-1)">Користувач</text>
+			<ellipse cx="220.0" cy="235.0" rx="91.0" ry="22.0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="181.009521484375" y="232" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,464) scale(1,-1)">Побудувати індекс</text>
+			<path d="M 62,168 L 129,235 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<ellipse cx="220.0" cy="172.0" rx="91.0" ry="22.0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="188.225341796875" y="169" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,338) scale(1,-1)">Keyword-пошук</text>
+			<path d="M 62,168 L 129,172 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<ellipse cx="220.0" cy="109.0" rx="91.0" ry="22.0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="196.979248046875" y="106" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,212) scale(1,-1)">LLM-пошук</text>
+			<path d="M 62,168 L 129,109 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<ellipse cx="220.0" cy="46.0" rx="91.0" ry="22.0" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="182.69482421875" y="43" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,86) scale(1,-1)">Переглянути стан</text>
+			<path d="M 62,168 L 129,46 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="365" y="78" width="92" height="57" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="395.16259765625" y="110" style="font-family: Arial; font-size: 10px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,220) scale(1,-1)">Ollama</text>
+			<text x="392.3203125" y="95" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,190) scale(1,-1)">«external»</text>
+			<path d="M 311,109 L 365,109 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+		</g>
+	</g>
+</svg>

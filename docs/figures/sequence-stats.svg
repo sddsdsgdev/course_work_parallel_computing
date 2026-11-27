@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="500" height="439" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 439" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="439"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-439)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5.0" y="404" width="86.0" height="26" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="34.6640625" y="413" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,826) scale(1,-1)">Web UI</text>
+			<path d="M 48,15 L 48,404 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<rect x="139.66666666666666" y="404" width="86.0" height="26" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="170.88541666666666" y="413" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,826) scale(1,-1)">Server</text>
+			<path d="M 182.666667,15 L 182.666667,404 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<rect x="274.3333333333333" y="404" width="86.0" height="26" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="292.2044270833333" y="413" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,826) scale(1,-1)">SearchEngine</text>
+			<path d="M 317.333333,15 L 317.333333,404 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<rect x="409.0" y="404" width="86.0" height="26" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,92%); fill-rule: evenodd;"/>
+			<text x="439.330078125" y="413" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,826) scale(1,-1)">Ollama</text>
+			<path d="M 452,15 L 452,404 Z" style="stroke: rgb(44%,50%,47%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<path d="M 48,374 L 182.666667,374 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="182.6667 374, 176.3635 377.0448, 176.3635 370.9552" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="89.99153645833333" y="381.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,762) scale(1,-1)">GET /api/stats</text>
+			<path d="M 182.666667,331 L 317.333333,331 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="317.3333 331, 311.0302 334.0448, 311.0302 327.9552" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="231.1015625" y="338.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,676) scale(1,-1)">snapshot()</text>
+			<path d="M 317.333333,288 L 182.666667,288 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="182.6667 288, 188.9698 284.9552, 188.9698 291.0448" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="205.08984375" y="295.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,590) scale(1,-1)">documents, time, threads</text>
+			<path d="M 182.666667,245 L 48,245 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="48 245, 54.30313 241.9552, 54.30313 248.0448" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="86.21028645833333" y="252.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,504) scale(1,-1)">200: stats JSON</text>
+			<path d="M 48,202 L 182.666667,202 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="182.6667 202, 176.3635 205.0448, 176.3635 198.9552" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="87.54036458333333" y="209.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,418) scale(1,-1)">GET /api/health</text>
+			<path d="M 182.666667,159 L 452,159 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="452 159, 445.6969 162.0448, 445.6969 155.9552" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="269.5384114583333" y="166.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,332) scale(1,-1)">GET /api/tags (2 s timeout)</text>
+			<path d="M 452,116 L 182.666667,116 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="182.6667 116, 188.9698 112.9552, 188.9698 119.0448" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="298.8802083333333" y="123.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,246) scale(1,-1)">availability</text>
+			<path d="M 182.666667,73 L 48,73 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 4, 3;"/>
+			<polygon points="48 73, 54.30313 69.95524, 54.30313 76.04476" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="81.75911458333333" y="80.0" style="font-family: Arial; font-size: 8px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,160) scale(1,-1)">200: status, ollama</text>
+		</g>
+	</g>
+</svg>

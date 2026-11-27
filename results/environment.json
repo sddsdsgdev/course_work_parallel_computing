@@ -1,0 +1,28 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "logical_cpus": 16,
+  "python": "3.12.14",
+  "dataset": {
+    "bytes": 2147483648,
+    "documents": 10000,
+    "index_build_time_ms": 2991.0555,
+    "model": "qwen2.5:0.5b",
+    "threads_used": 4,
+    "vocabulary": 862
+  },
+  "index_repeats": 3,
+  "search_seconds_per_concurrency": 4,
+  "queries": [
+    "parallel computing",
+    "machine learning",
+    "database",
+    "network",
+    "apple",
+    "energy",
+    "space"
+  ],
+  "index_conditions": "shuffled trials, warm OS file cache; server-side steady_clock timings",
+  "search_conditions": "closed-loop Python urllib HTTP clients on same host; keyword only, no LLM; includes HTTP and snippet I/O",
+  "ollama_in_throughput": false
+}

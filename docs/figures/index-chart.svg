@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="500" height="300" preserveAspectRatio="xMinYMin meet" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="500" height="300"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-300)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 66,48 L 480,48 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="480 48, 473.6969 51.04476, 473.6969 44.95524" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<path d="M 66,48 L 66,273 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="66 273, 62.95524 266.6969, 69.04476 266.6969" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<path d="M 66,48 L 476,48 Z" style="stroke: rgb(87%,89%,87%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="44.48876953125" y="45.0" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,90) scale(1,-1)">0.0</text>
+			<path d="M 66,91.4 L 476,91.4 Z" style="stroke: rgb(87%,89%,87%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="44.48876953125" y="88.4" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,176) scale(1,-1)">1.8</text>
+			<path d="M 66,134.8 L 476,134.8 Z" style="stroke: rgb(87%,89%,87%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="44.48876953125" y="131.8" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,263) scale(1,-1)">3.7</text>
+			<path d="M 66,178.2 L 476,178.2 Z" style="stroke: rgb(87%,89%,87%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="44.48876953125" y="175.2" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,350) scale(1,-1)">5.5</text>
+			<path d="M 66,221.6 L 476,221.6 Z" style="stroke: rgb(87%,89%,87%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="44.48876953125" y="218.6" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,437) scale(1,-1)">7.3</text>
+			<path d="M 66,265 L 476,265 Z" style="stroke: rgb(87%,89%,87%); stroke-linecap: butt; stroke-width: 0.5;"/>
+			<text x="44.48876953125" y="262.0" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,524) scale(1,-1)">9.2</text>
+			<text x="89.122314453125" y="31" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,62) scale(1,-1)">1</text>
+			<path d="M 91.625,236.350405 L 91.625,236.695652 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 87.625,236.350405 L 95.625,236.350405 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 87.625,236.695652 L 95.625,236.695652 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="114.747314453125" y="31" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,62) scale(1,-1)">2</text>
+			<path d="M 117.25,153.783032 L 117.25,155.647119 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 113.25,153.783032 L 121.25,153.783032 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 113.25,155.647119 L 121.25,155.647119 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="165.997314453125" y="31" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,62) scale(1,-1)">4</text>
+			<path d="M 168.5,111.088777 L 168.5,112.496775 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 164.5,111.088777 L 172.5,111.088777 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 164.5,112.496775 L 172.5,112.496775 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="268.497314453125" y="31" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,62) scale(1,-1)">8</text>
+			<path d="M 271,94.858685 L 271,94.931057 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 267,94.858685 L 275,94.858685 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 267,94.931057 L 275,94.931057 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="470.99462890625" y="31" style="font-family: Arial; font-size: 9px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,62) scale(1,-1)">16</text>
+			<path d="M 476,88.728648 L 476,88.821538 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 472,88.728648 L 480,88.728648 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 472,88.821538 L 480,88.821538 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 91.625,236.49441 L 117.25,155.448867 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 117.25,155.448867 L 168.5,111.812699 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 168.5,111.812699 L 271,94.886596 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 271,94.886596 L 476,88.750696 Z" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="91.625" cy="236.49441040550667" r="3.2" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<circle cx="117.25" cy="155.44886680969512" r="3.2" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<circle cx="168.5" cy="111.81269896134123" r="3.2" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<circle cx="271.0" cy="94.88659587648965" r="3.2" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<circle cx="476.0" cy="88.75069647792319" r="3.2" style="stroke: rgb(13%,43%,32%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,43%,32%); fill-rule: evenodd;"/>
+			<text x="66" y="284" style="font-family: Arial; font-size: 10px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,568) scale(1,-1)">Час побудови індексу, с</text>
+			<text x="232.85791015625" y="9" style="font-family: Arial; font-size: 10px;fill: rgb(14%,23%,21%); stroke:none;" transform="translate(0,18) scale(1,-1)">Кількість потоків</text>
+		</g>
+	</g>
+</svg>
