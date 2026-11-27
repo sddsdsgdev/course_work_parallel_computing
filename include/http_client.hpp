@@ -1,6 +1,6 @@
 #pragma once
 
-#include <asio.hpp>
+#include "asio_platform.hpp"
 #include <chrono>
 #include <cctype>
 #include <sstream>
