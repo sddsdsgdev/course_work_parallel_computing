@@ -1,0 +1,11 @@
+.tools/
+.deps/
+build/
+tmp/
+data/generated/
+data/benchmark/
+__pycache__/
+*.log
+.env
+output/
+!output/.gitkeep

@@ -1,0 +1,10 @@
+.git
+.tools
+.deps
+build
+tmp
+data/generated
+data/benchmark
+output
+results
+*.pdf
