@@ -211,7 +211,6 @@ ctest --test-dir build-tsan --output-on-failure
 - `docs/student.json` — ФИО, группа, ссылка на репозиторий; после заполнения
   запусти `python scripts/make_report.py`, чтобы обновить титульный лист PDF.
 - `docs/uml/` — исходники PlantUML; `docs/figures/` — векторные рисунки и графики.
-- `docs/PROMPTS.txt` — использованные пользовательские запросы и промпт Ollama.
 - `docs/VIDEO.txt` — сценарий собственного видеообъяснения на 4–6 минут.
 
 Для генерации отчёта нужны `reportlab` и шрифт с украинскими буквами:
