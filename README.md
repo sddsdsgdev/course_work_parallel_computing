@@ -222,8 +222,8 @@ ctest --test-dir build-tsan --output-on-failure
 Репозиторий: https://github.com/sddsdsgdev/course_work_parallel_computing
 
 История Git создана по этапам работы; большие данные, модели,
-компилятор и бинарники исключены. Репозиторий приватный: для проверки
-работы преподавателю потребуется доступ.
+компилятор и бинарники исключены. Репозиторий публичный: преподаватель
+может открыть код и протокол по ссылке без приглашения.
 
 ```sh
 git clone https://github.com/sddsdsgdev/course_work_parallel_computing.git
