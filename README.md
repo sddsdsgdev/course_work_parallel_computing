@@ -219,15 +219,16 @@ ctest --test-dir build-tsan --output-on-failure
 
 ## GitHub
 
-Локальная история Git уже создана по этапам работы; большие данные, модели,
-компилятор и бинарники исключены. Удалённый репозиторий пока не создан.
-Создай пустой репозиторий на GitHub, затем выполни:
+Репозиторий: https://github.com/sddsdsgdev/course_work_parallel_computing
+
+История Git создана по этапам работы; большие данные, модели,
+компилятор и бинарники исключены. Репозиторий приватный: для проверки
+работы преподавателю потребуется доступ.
 
 ```sh
-git remote add origin https://github.com/ТВОЙ_ЛОГИН/course_work_parallel_computing.git
-git push -u origin HEAD
+git clone https://github.com/sddsdsgdev/course_work_parallel_computing.git
 ```
 
-Впиши реальный URL в `docs/student.json` и пересобери протокол.
+Адрес репозитория уже указан в `docs/student.json` и на титульном листе PDF.
 В `.github/workflows/ci.yml` подготовлены Linux-сборка, тесты и сборка Docker image.
-Загрузка кода на GitHub и работа CI в этой сессии не выполнялись.
+Результат CI нужно проверять на вкладке Actions после загрузки кода.
